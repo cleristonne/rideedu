@@ -38,8 +38,8 @@ RIDE_EDICOES.registrar({"rotulo": "20 a 26 nov. 2026"}, {
   ],
   "spotlight": {
     "rubric": "Capa · Financiamento",
-    "title": "VAAR 2027: municípios já podem consultar resultados e devem avaliar riscos para o orçamento da educação",
-    "dek": "Resultados no Simec permitem diagnóstico por rede; habilitação não assegura repasse."
+    "title": "Todos os municípios do Vale do São Francisco cumprem condicionalidades e se habilitam a receber a complementação-VAAR do Fundeb em 2027",
+    "dek": "Os 17 municípios da região atenderam às cinco exigências legais e apresentaram evolução nos indicadores educacionais. Em todo o país, os recursos destinados a essa modalidade de complementação estão estimados em R$ 8,1 bilhões."
   },
   "editorial": {
     "rubric": "Editorial · Margens",
@@ -57,6 +57,43 @@ RIDE_EDICOES.registrar({"rotulo": "20 a 26 nov. 2026"}, {
       "kicker": "Capa e Brasil",
       "title": "Financiamento e políticas nacionais",
       "stories": [
+        {
+          "rubric": "Vale do São Francisco · Fundeb · 30/11",
+          "title": "Todos os municípios do Vale do São Francisco cumprem condicionalidades e se habilitam a receber a complementação-VAAR do Fundeb em 2027",
+          "dek": "Os 17 municípios da região atenderam às cinco exigências legais e apresentaram evolução nos indicadores educacionais. Em todo o país, os recursos destinados a essa modalidade de complementação estão estimados em R$ 8,1 bilhões.",
+          "byline": "RIDEEdu",
+          "paragraphs": [
+            "Todos os 17 municípios que integram os territórios do Sertão do São Francisco, na Bahia e em Pernambuco, estão habilitados a receber recursos da complementação da União ao Fundeb, na modalidade Valor Aluno Ano por Resultado (VAAR), em 2027. O resultado consta na Portaria FNDE nº 1.068, de 25 de novembro de 2026, publicada no Diário Oficial da União na última sexta-feira (27).",
+            "Os municípios cumpriram as cinco condicionalidades previstas na Lei nº 14.113/2020 e apresentaram evolução em pelo menos um dos indicadores de atendimento ou de aprendizagem com redução das desigualdades educacionais.",
+            "Na região, 16 municípios apresentaram evolução simultânea nos dois indicadores. Sobradinho, na Bahia, foi o único que se habilitou mediante evolução exclusivamente no indicador de aprendizagem.",
+            "## Confira os municípios habilitados",
+            "<strong>Bahia:</strong> Campo Alegre de Lourdes, Canudos, Casa Nova, Curaçá, Juazeiro, Pilão Arcado, Remanso, Sento Sé, Sobradinho e Uauá.",
+            "<strong>Pernambuco:</strong> Afrânio, Cabrobó, Dormentes, Lagoa Grande, Orocó, Petrolina e Santa Maria da Boa Vista.",
+            "Com 100% dos municípios habilitados, a região supera o percentual nacional, que alcançou 83,9% dos entes federados avaliados.",
+            "## Número de habilitados cresce 54,5% no Brasil",
+            "Segundo o Fundo Nacional de Desenvolvimento da Educação (FNDE), o número de entes federados habilitados passou de 3.038, em 2026, para 4.695, em 2027, um crescimento de 54,5%.",
+            "Um dos avanços mais expressivos ocorreu no cumprimento da condicionalidade III, que trata da redução das desigualdades educacionais socioeconômicas e raciais. O número de entes que atenderam a esse requisito passou de 3.666 para 5.131.",
+            "## O que é a complementação-VAAR?",
+            "Instituído pelo novo Fundeb, o VAAR corresponde a 2,5 pontos percentuais da complementação da União ao Fundo, cuja distribuição está condicionada ao cumprimento de requisitos de gestão e à evolução dos resultados educacionais.",
+            "Para receber os recursos, as redes públicas de ensino precisam atender a cinco condicionalidades:",
+            "• Seleção de gestores escolares com base em critérios técnicos de mérito e desempenho, observadas as possibilidades previstas em lei;",
+            "• Participação mínima de 80% dos estudantes nas avaliações nacionais, nos anos escolares avaliados;",
+            "• Redução das desigualdades educacionais socioeconômicas e raciais;",
+            "• Regime de colaboração entre estados e municípios, formalizado na legislação estadual;",
+            "• Referenciais curriculares alinhados à Base Nacional Comum Curricular (BNCC).",
+            "O cumprimento dessas exigências deve estar associado à evolução dos indicadores educacionais, conforme as metodologias estabelecidas para cada exercício.",
+            "## Municípios aguardam definição dos valores",
+            "A habilitação assegura às redes municipais o acesso a uma modalidade adicional de financiamento da educação básica. Os valores individualizados, entretanto, não constam na portaria publicada pelo FNDE e deverão ser conhecidos com a divulgação das estimativas do Fundeb para 2027.",
+            "A habilitação de todos os municípios do Vale do São Francisco representa uma perspectiva favorável para o financiamento das políticas educacionais da região no próximo exercício. O resultado, contudo, não significa que as desigualdades educacionais tenham sido superadas. A magnitude dos avanços e as diferenças entre as redes municipais ainda precisam ser examinadas a partir dos indicadores de cada território.",
+            "<em>Fontes: Fundo Nacional de Desenvolvimento da Educação (FNDE); Portaria FNDE nº 1.068/2026; Lei Federal nº 14.113/2020.</em>"
+          ],
+          "photo": "newsletters/fotos/vaar-2027-habilitacao-vale.png",
+          "credit": "Gráfico: RIDE EDU · Margens, com dados do FNDE",
+          "photoSource": "https://www.gov.br/fnde/",
+          "sourceLabel": "FNDE · Portaria nº 1.068/2026",
+          "sourceUrl": "https://www.gov.br/fnde/",
+          "published": "30/11/2026"
+        },
         {
           "rubric": "Brasil · Fundeb · 25/11",
           "title": "VAAR 2027: municípios já podem consultar resultados e devem avaliar riscos para o orçamento da educação",
