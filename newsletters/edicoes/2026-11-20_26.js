@@ -12,9 +12,9 @@ RIDE_EDICOES.registrar({"rotulo": "20 a 26 nov. 2026"}, {
   "dateLabel": "26 de novembro de 2026",
   "stats": [
     {
-      "rubric": "VAAR 2027",
-      "value": "5/5",
-      "label": "condicionalidades com resultados disponíveis",
+      "rubric": "VAAR 2027 · Vale do São Francisco",
+      "value": "17/17",
+      "label": "municípios habilitados",
       "color": "blue"
     },
     {
